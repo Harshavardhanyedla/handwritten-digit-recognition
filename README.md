@@ -200,8 +200,9 @@ The model is evaluated using:
 
 ## License
 
-This project is for educational purposes. The MNIST dataset is publicly available and widely used in machine learning research.
+This project is created and owned by Harsha Vardhan.  
+It is not allowed to use, modify, or distribute this project without prior permission from the author.
 
 ## Contact
 
-For questions or suggestions, please refer to the project documentation or create an issue in the project repository.
+For any questions, collaborations, or suggestions, please contact Harsha via email codeharshaa@gmail.com
